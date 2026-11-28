@@ -1,0 +1,33 @@
+name: Participation or coordination question
+description: Ask a question about contributing, collaboration, or where to start.
+title: "[Question]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For broad, open-ended discussion, use GitHub Discussions once enabled. This issue is public. Do not include personal, financial, or security-sensitive information.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Getting started
+        - Contributing to documentation
+        - Governance research
+        - Software or tooling
+        - Collaboration between DAOs
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Include enough context for the community to respond.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you checked so far?
+      description: Link relevant documentation or explain what you have already tried.

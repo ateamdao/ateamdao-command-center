@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ATeamDAO Discussions
+    url: https://github.com/ateamdao/ateamdao-command-center/discussions
+    about: Use Discussions for open-ended questions and community conversation once enabled in repository settings.

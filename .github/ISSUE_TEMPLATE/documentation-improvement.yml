@@ -1,0 +1,40 @@
+name: Documentation improvement
+description: Report an unclear, incorrect, or missing piece of documentation.
+title: "[Docs]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please keep suggestions constructive and distinguish confirmed information from proposals. Never include secrets or sensitive personal information.
+  - type: input
+    id: location
+    attributes:
+      label: Page or section
+      description: Link the document or name the section.
+      placeholder: docs/GOVERNANCE.md — Proposal process
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What could be improved?
+      description: Explain what is unclear, inaccurate, or missing.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change
+      description: Share proposed wording or a practical improvement.
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or rationale
+      description: Link a source or explain the reasoning. Note whether this is a confirmed fact or a proposal.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have checked that this report does not include credentials, private keys, or sensitive personal information.
+          required: true

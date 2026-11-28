@@ -1,0 +1,54 @@
+name: Governance or ecosystem proposal
+description: Suggest a change or initiative for community discussion. Submitting this issue does not constitute approval.
+title: "[Proposal]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is a developing documentation and coordination hub. An issue is a proposal for discussion, not a binding governance decision. Do not include sensitive information, personal data, private keys, or credentials.
+  - type: input
+    id: summary
+    attributes:
+      label: Proposal summary
+      description: State the change or initiative in one sentence.
+      placeholder: What would you like the community to consider?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and problem
+      description: What need, opportunity, or problem does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Describe the suggested change and who it may affect.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, references, or examples
+      description: Link sources where possible. Separate established facts from assumptions.
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks, costs, and alternatives
+      description: What could go wrong, what resources may be needed, and what alternatives were considered?
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Possible next steps
+      description: Who might need to review or implement this, and how should outcomes be reported?
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Before submitting
+      options:
+        - label: I understand this issue is a proposal and does not create authority, membership, funding, or voting rights.
+          required: true
+        - label: I have not included secrets, private keys, credentials, or personal/sensitive information.
+          required: true
